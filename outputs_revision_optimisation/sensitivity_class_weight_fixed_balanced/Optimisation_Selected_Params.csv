@@ -1,0 +1,241 @@
+Fold,Model,Tuning,Params
+1,LR,Default,{}
+1,LR,Grid,{'clf__C': 0.1}
+1,LR,Bayesian,"{'C': 0.5496117550363401, 'l1_ratio': 0.5475148858664263, 'class_weight': None}"
+1,SVM,Default,{}
+1,SVM,Grid,"{'clf__C': 0.1, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+1,SVM,Bayesian,"{'kernel': 'linear', 'C': 0.21901369387242745, 'class_weight': None}"
+1,KNN,Default,{}
+1,KNN,Grid,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 13, 'clf__weights': 'distance'}"
+1,KNN,Bayesian,"{'n_neighbors': 74, 'weights': 'distance', 'p': 1}"
+1,DT,Default,{}
+1,DT,Grid,"{'clf__criterion': 'entropy', 'clf__max_depth': 5}"
+1,DT,Bayesian,"{'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 11, 'ccp_alpha': 0.0014615259232492867, 'class_weight': None}"
+1,RF,Default,{}
+1,RF,Grid,"{'clf__max_depth': 15, 'clf__n_estimators': 400}"
+1,RF,Bayesian,"{'n_estimators': 400, 'max_depth': 16, 'min_samples_leaf': 2, 'max_features': 0.5, 'class_weight': None}"
+1,GB,Default,{}
+1,GB,Grid,"{'clf__learning_rate': 0.05, 'clf__n_estimators': 200}"
+1,GB,Bayesian,"{'n_estimators': 400, 'learning_rate': 0.041212865047329995, 'max_depth': 2, 'subsample': 0.8086400576569649, 'min_samples_leaf': 12, 'max_features': 'sqrt'}"
+1,XGB,Default,{}
+1,XGB,Grid,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__n_estimators': 400}"
+1,XGB,Bayesian,"{'n_estimators': 450, 'learning_rate': 0.08897052431138698, 'max_depth': 4, 'min_child_weight': 10.367231253482117, 'subsample': 0.8144807981911799, 'colsample_bytree': 0.4863452205191491, 'reg_lambda': 3.3783374837713915, 'reg_alpha': 4.290420532420044, 'scale_pos_weight': 1.0}"
+1,CatBoost,Default,{}
+1,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+1,CatBoost,Bayesian,"{'iterations': 700, 'learning_rate': 0.012847687685775334, 'depth': 5, 'l2_leaf_reg': 22.216867414995846, 'random_strength': 2.4663063393960396, 'bagging_temperature': 0.06162405641946046, 'auto_class_weights': 'None'}"
+2,LR,Default,{}
+2,LR,Grid,{'clf__C': 0.1}
+2,LR,Bayesian,"{'C': 0.9441908951329717, 'l1_ratio': 0.7490156410003659, 'class_weight': None}"
+2,SVM,Default,{}
+2,SVM,Grid,"{'clf__C': 0.1, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+2,SVM,Bayesian,"{'kernel': 'linear', 'C': 1.6748006956962507, 'class_weight': None}"
+2,KNN,Default,{}
+2,KNN,Grid,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 13, 'clf__weights': 'distance'}"
+2,KNN,Bayesian,"{'n_neighbors': 70, 'weights': 'distance', 'p': 1}"
+2,DT,Default,{}
+2,DT,Grid,"{'clf__criterion': 'entropy', 'clf__max_depth': 5}"
+2,DT,Bayesian,"{'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 30, 'ccp_alpha': 0.00010289063621985515, 'class_weight': 'balanced'}"
+2,RF,Default,{}
+2,RF,Grid,"{'clf__max_depth': 10, 'clf__n_estimators': 200}"
+2,RF,Bayesian,"{'n_estimators': 700, 'max_depth': None, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'class_weight': None}"
+2,GB,Default,{}
+2,GB,Grid,"{'clf__learning_rate': 0.1, 'clf__n_estimators': 100}"
+2,GB,Bayesian,"{'n_estimators': 300, 'learning_rate': 0.06645381959568626, 'max_depth': 3, 'subsample': 0.6637885874593668, 'min_samples_leaf': 29, 'max_features': 'sqrt'}"
+2,XGB,Default,{}
+2,XGB,Grid,"{'clf__learning_rate': 0.1, 'clf__max_depth': 5, 'clf__n_estimators': 400}"
+2,XGB,Bayesian,"{'n_estimators': 750, 'learning_rate': 0.1177625208860856, 'max_depth': 2, 'min_child_weight': 8.839563301726045, 'subsample': 0.5991005732526029, 'colsample_bytree': 0.6739960247216451, 'reg_lambda': 0.1468496954087848, 'reg_alpha': 6.580182658592613, 'scale_pos_weight': 1.0}"
+2,CatBoost,Default,{}
+2,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+2,CatBoost,Bayesian,"{'iterations': 500, 'learning_rate': 0.023955950403858107, 'depth': 6, 'l2_leaf_reg': 18.28721510483526, 'random_strength': 5.39430930356395, 'bagging_temperature': 0.9333142593538537, 'auto_class_weights': 'None'}"
+3,LR,Default,{}
+3,LR,Grid,{'clf__C': 0.1}
+3,LR,Bayesian,"{'C': 0.5810502521121903, 'l1_ratio': 0.5319045906898491, 'class_weight': None}"
+3,SVM,Default,{}
+3,SVM,Grid,"{'clf__C': 1, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+3,SVM,Bayesian,"{'kernel': 'linear', 'C': 1.5450065005541234, 'class_weight': None}"
+3,KNN,Default,{}
+3,KNN,Grid,"{'clf__metric': 'minkowski', 'clf__n_neighbors': 11, 'clf__weights': 'distance'}"
+3,KNN,Bayesian,"{'n_neighbors': 66, 'weights': 'distance', 'p': 1}"
+3,DT,Default,{}
+3,DT,Grid,"{'clf__criterion': 'entropy', 'clf__max_depth': 5}"
+3,DT,Bayesian,"{'criterion': 'entropy', 'max_depth': 4, 'min_samples_leaf': 14, 'ccp_alpha': 0.0005502179776369967, 'class_weight': None}"
+3,RF,Default,{}
+3,RF,Grid,"{'clf__max_depth': None, 'clf__n_estimators': 400}"
+3,RF,Bayesian,"{'n_estimators': 700, 'max_depth': None, 'min_samples_leaf': 4, 'max_features': 0.5, 'class_weight': 'balanced_subsample'}"
+3,GB,Default,{}
+3,GB,Grid,"{'clf__learning_rate': 0.05, 'clf__n_estimators': 100}"
+3,GB,Bayesian,"{'n_estimators': 600, 'learning_rate': 0.012462154833047513, 'max_depth': 2, 'subsample': 0.7252760050459875, 'min_samples_leaf': 28, 'max_features': None}"
+3,XGB,Default,{}
+3,XGB,Grid,"{'clf__learning_rate': 0.01, 'clf__max_depth': 3, 'clf__n_estimators': 400}"
+3,XGB,Bayesian,"{'n_estimators': 700, 'learning_rate': 0.01507907240635571, 'max_depth': 4, 'min_child_weight': 7.250100901196785, 'subsample': 0.5236083742626815, 'colsample_bytree': 0.852834904713665, 'reg_lambda': 0.054856261443196615, 'reg_alpha': 0.025507132062427388, 'scale_pos_weight': 1.0}"
+3,CatBoost,Default,{}
+3,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+3,CatBoost,Bayesian,"{'iterations': 900, 'learning_rate': 0.012220492214226907, 'depth': 4, 'l2_leaf_reg': 1.7960203997155666, 'random_strength': 5.845665120287599, 'bagging_temperature': 0.6663324712234675, 'auto_class_weights': 'None'}"
+4,LR,Default,{}
+4,LR,Grid,{'clf__C': 0.1}
+4,LR,Bayesian,"{'C': 0.7595353550928072, 'l1_ratio': 0.5256482466907904, 'class_weight': None}"
+4,SVM,Default,{}
+4,SVM,Grid,"{'clf__C': 0.01, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+4,SVM,Bayesian,"{'kernel': 'linear', 'C': 1.2689455179546822, 'class_weight': None}"
+4,KNN,Default,{}
+4,KNN,Grid,"{'clf__metric': 'minkowski', 'clf__n_neighbors': 9, 'clf__weights': 'distance'}"
+4,KNN,Bayesian,"{'n_neighbors': 43, 'weights': 'distance', 'p': 1}"
+4,DT,Default,{}
+4,DT,Grid,"{'clf__criterion': 'entropy', 'clf__max_depth': 5}"
+4,DT,Bayesian,"{'criterion': 'entropy', 'max_depth': 9, 'min_samples_leaf': 34, 'ccp_alpha': 0.00035177679423677096, 'class_weight': 'balanced'}"
+4,RF,Default,{}
+4,RF,Grid,"{'clf__max_depth': 15, 'clf__n_estimators': 400}"
+4,RF,Bayesian,"{'n_estimators': 200, 'max_depth': None, 'min_samples_leaf': 3, 'max_features': 'sqrt', 'class_weight': None}"
+4,GB,Default,{}
+4,GB,Grid,"{'clf__learning_rate': 0.05, 'clf__n_estimators': 200}"
+4,GB,Bayesian,"{'n_estimators': 500, 'learning_rate': 0.025480251632692737, 'max_depth': 2, 'subsample': 0.7271079470310037, 'min_samples_leaf': 21, 'max_features': 'sqrt'}"
+4,XGB,Default,{}
+4,XGB,Grid,"{'clf__learning_rate': 0.01, 'clf__max_depth': 3, 'clf__n_estimators': 400}"
+4,XGB,Bayesian,"{'n_estimators': 150, 'learning_rate': 0.06208112147909737, 'max_depth': 2, 'min_child_weight': 2.449502410040595, 'subsample': 0.8179490365461093, 'colsample_bytree': 0.38653383954782716, 'reg_lambda': 0.519713719612948, 'reg_alpha': 0.024298826289333993, 'scale_pos_weight': 5.190789473684211}"
+4,CatBoost,Default,{}
+4,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+4,CatBoost,Bayesian,"{'iterations': 700, 'learning_rate': 0.010488949829019384, 'depth': 3, 'l2_leaf_reg': 9.380995506011379, 'random_strength': 0.016875736159353814, 'bagging_temperature': 0.8755187033248316, 'auto_class_weights': 'None'}"
+5,LR,Default,{}
+5,LR,Grid,{'clf__C': 1}
+5,LR,Bayesian,"{'C': 0.5435985454307092, 'l1_ratio': 0.9722026972739002, 'class_weight': None}"
+5,SVM,Default,{}
+5,SVM,Grid,"{'clf__C': 0.01, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+5,SVM,Bayesian,"{'kernel': 'linear', 'C': 0.16173641950273748, 'class_weight': None}"
+5,KNN,Default,{}
+5,KNN,Grid,"{'clf__metric': 'minkowski', 'clf__n_neighbors': 13, 'clf__weights': 'distance'}"
+5,KNN,Bayesian,"{'n_neighbors': 75, 'weights': 'distance', 'p': 1}"
+5,DT,Default,{}
+5,DT,Grid,"{'clf__criterion': 'gini', 'clf__max_depth': 5}"
+5,DT,Bayesian,"{'criterion': 'entropy', 'max_depth': 5, 'min_samples_leaf': 25, 'ccp_alpha': 0.00026442801156904155, 'class_weight': 'balanced'}"
+5,RF,Default,{}
+5,RF,Grid,"{'clf__max_depth': None, 'clf__n_estimators': 400}"
+5,RF,Bayesian,"{'n_estimators': 400, 'max_depth': 12, 'min_samples_leaf': 1, 'max_features': 0.5, 'class_weight': None}"
+5,GB,Default,{}
+5,GB,Grid,"{'clf__learning_rate': 0.1, 'clf__n_estimators': 200}"
+5,GB,Bayesian,"{'n_estimators': 400, 'learning_rate': 0.038205393272098105, 'max_depth': 2, 'subsample': 0.8470097295956517, 'min_samples_leaf': 8, 'max_features': 'sqrt'}"
+5,XGB,Default,{}
+5,XGB,Grid,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__n_estimators': 200}"
+5,XGB,Bayesian,"{'n_estimators': 550, 'learning_rate': 0.02937456007916152, 'max_depth': 2, 'min_child_weight': 1.2766962790916832, 'subsample': 0.6601092145775821, 'colsample_bytree': 0.3717540239164349, 'reg_lambda': 1.5785342279976904, 'reg_alpha': 1.6973403420608109, 'scale_pos_weight': 5.190789473684211}"
+5,CatBoost,Default,{}
+5,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+5,CatBoost,Bayesian,"{'iterations': 400, 'learning_rate': 0.020414847427673216, 'depth': 5, 'l2_leaf_reg': 6.624317093503263, 'random_strength': 2.5995656856479843, 'bagging_temperature': 0.8544319195046621, 'auto_class_weights': 'None'}"
+6,LR,Default,{}
+6,LR,Grid,{'clf__C': 0.1}
+6,LR,Bayesian,"{'C': 0.917480011050862, 'l1_ratio': 0.5483458243654266, 'class_weight': None}"
+6,SVM,Default,{}
+6,SVM,Grid,"{'clf__C': 0.1, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+6,SVM,Bayesian,"{'kernel': 'linear', 'C': 1.0754411850941992, 'class_weight': None}"
+6,KNN,Default,{}
+6,KNN,Grid,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 13, 'clf__weights': 'distance'}"
+6,KNN,Bayesian,"{'n_neighbors': 67, 'weights': 'distance', 'p': 1}"
+6,DT,Default,{}
+6,DT,Grid,"{'clf__criterion': 'entropy', 'clf__max_depth': 5}"
+6,DT,Bayesian,"{'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 26, 'ccp_alpha': 1.75661623687332e-05, 'class_weight': None}"
+6,RF,Default,{}
+6,RF,Grid,"{'clf__max_depth': 10, 'clf__n_estimators': 400}"
+6,RF,Bayesian,"{'n_estimators': 500, 'max_depth': 16, 'min_samples_leaf': 10, 'max_features': 0.5, 'class_weight': 'balanced_subsample'}"
+6,GB,Default,{}
+6,GB,Grid,"{'clf__learning_rate': 0.01, 'clf__n_estimators': 300}"
+6,GB,Bayesian,"{'n_estimators': 400, 'learning_rate': 0.02869675547805483, 'max_depth': 2, 'subsample': 0.7745844518275509, 'min_samples_leaf': 21, 'max_features': 'sqrt'}"
+6,XGB,Default,{}
+6,XGB,Grid,"{'clf__learning_rate': 0.01, 'clf__max_depth': 3, 'clf__n_estimators': 400}"
+6,XGB,Bayesian,"{'n_estimators': 500, 'learning_rate': 0.02007248044912614, 'max_depth': 2, 'min_child_weight': 1.5048722464885949, 'subsample': 0.694441139987203, 'colsample_bytree': 0.9532645366256453, 'reg_lambda': 0.15729244663121236, 'reg_alpha': 3.303085407564602, 'scale_pos_weight': 1.0}"
+6,CatBoost,Default,{}
+6,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+6,CatBoost,Bayesian,"{'iterations': 800, 'learning_rate': 0.01077837210515682, 'depth': 5, 'l2_leaf_reg': 10.112184864856175, 'random_strength': 5.67867470244189, 'bagging_temperature': 0.05788320408814114, 'auto_class_weights': 'None'}"
+7,LR,Default,{}
+7,LR,Grid,{'clf__C': 0.1}
+7,LR,Bayesian,"{'C': 3.2489571354834488, 'l1_ratio': 0.20752379686557718, 'class_weight': None}"
+7,SVM,Default,{}
+7,SVM,Grid,"{'clf__C': 0.1, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+7,SVM,Bayesian,"{'kernel': 'linear', 'C': 0.25215599550239215, 'class_weight': None}"
+7,KNN,Default,{}
+7,KNN,Grid,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 13, 'clf__weights': 'distance'}"
+7,KNN,Bayesian,"{'n_neighbors': 72, 'weights': 'distance', 'p': 1}"
+7,DT,Default,{}
+7,DT,Grid,"{'clf__criterion': 'gini', 'clf__max_depth': 5}"
+7,DT,Bayesian,"{'criterion': 'entropy', 'max_depth': 6, 'min_samples_leaf': 13, 'ccp_alpha': 0.0014190913201910793, 'class_weight': None}"
+7,RF,Default,{}
+7,RF,Grid,"{'clf__max_depth': 15, 'clf__n_estimators': 200}"
+7,RF,Bayesian,"{'n_estimators': 500, 'max_depth': None, 'min_samples_leaf': 3, 'max_features': 0.3, 'class_weight': None}"
+7,GB,Default,{}
+7,GB,Grid,"{'clf__learning_rate': 0.05, 'clf__n_estimators': 300}"
+7,GB,Bayesian,"{'n_estimators': 600, 'learning_rate': 0.01686075124822794, 'max_depth': 4, 'subsample': 0.6527705529030328, 'min_samples_leaf': 30, 'max_features': 'sqrt'}"
+7,XGB,Default,{}
+7,XGB,Grid,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__n_estimators': 400}"
+7,XGB,Bayesian,"{'n_estimators': 400, 'learning_rate': 0.01907054219705034, 'max_depth': 2, 'min_child_weight': 5.6581046784296545, 'subsample': 0.647595571035411, 'colsample_bytree': 0.7922423368666732, 'reg_lambda': 0.35487375223342177, 'reg_alpha': 2.2685361871305747, 'scale_pos_weight': 1.0}"
+7,CatBoost,Default,{}
+7,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+7,CatBoost,Bayesian,"{'iterations': 800, 'learning_rate': 0.015635192195476988, 'depth': 6, 'l2_leaf_reg': 13.108200177503166, 'random_strength': 9.977865150572347, 'bagging_temperature': 0.3284553379942785, 'auto_class_weights': 'None'}"
+8,LR,Default,{}
+8,LR,Grid,{'clf__C': 0.1}
+8,LR,Bayesian,"{'C': 0.5297043000622683, 'l1_ratio': 0.9975005559477794, 'class_weight': None}"
+8,SVM,Default,{}
+8,SVM,Grid,"{'clf__C': 10, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+8,SVM,Bayesian,"{'kernel': 'linear', 'C': 0.5119038943031207, 'class_weight': None}"
+8,KNN,Default,{}
+8,KNN,Grid,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 13, 'clf__weights': 'distance'}"
+8,KNN,Bayesian,"{'n_neighbors': 75, 'weights': 'distance', 'p': 1}"
+8,DT,Default,{}
+8,DT,Grid,"{'clf__criterion': 'entropy', 'clf__max_depth': 5}"
+8,DT,Bayesian,"{'criterion': 'entropy', 'max_depth': 8, 'min_samples_leaf': 34, 'ccp_alpha': 4.3169195082161965e-05, 'class_weight': None}"
+8,RF,Default,{}
+8,RF,Grid,"{'clf__max_depth': 15, 'clf__n_estimators': 400}"
+8,RF,Bayesian,"{'n_estimators': 800, 'max_depth': 12, 'min_samples_leaf': 5, 'max_features': 0.3, 'class_weight': None}"
+8,GB,Default,{}
+8,GB,Grid,"{'clf__learning_rate': 0.05, 'clf__n_estimators': 200}"
+8,GB,Bayesian,"{'n_estimators': 500, 'learning_rate': 0.04290430356665792, 'max_depth': 2, 'subsample': 0.8392354952953108, 'min_samples_leaf': 24, 'max_features': 'sqrt'}"
+8,XGB,Default,{}
+8,XGB,Grid,"{'clf__learning_rate': 0.01, 'clf__max_depth': 3, 'clf__n_estimators': 400}"
+8,XGB,Bayesian,"{'n_estimators': 650, 'learning_rate': 0.015290649382211356, 'max_depth': 2, 'min_child_weight': 9.21841144238356, 'subsample': 0.6662710204118695, 'colsample_bytree': 0.9304679314062079, 'reg_lambda': 0.009723318565643782, 'reg_alpha': 0.019392997860638698, 'scale_pos_weight': 1.0}"
+8,CatBoost,Default,{}
+8,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+8,CatBoost,Bayesian,"{'iterations': 600, 'learning_rate': 0.013962985719140439, 'depth': 7, 'l2_leaf_reg': 5.627822368898776, 'random_strength': 2.653060623100299, 'bagging_temperature': 0.645167259602433, 'auto_class_weights': 'None'}"
+9,LR,Default,{}
+9,LR,Grid,{'clf__C': 0.1}
+9,LR,Bayesian,"{'C': 0.542803597174873, 'l1_ratio': 0.9724965795904571, 'class_weight': None}"
+9,SVM,Default,{}
+9,SVM,Grid,"{'clf__C': 0.1, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+9,SVM,Bayesian,"{'kernel': 'linear', 'C': 1.517766962007997, 'class_weight': None}"
+9,KNN,Default,{}
+9,KNN,Grid,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 13, 'clf__weights': 'distance'}"
+9,KNN,Bayesian,"{'n_neighbors': 74, 'weights': 'distance', 'p': 1}"
+9,DT,Default,{}
+9,DT,Grid,"{'clf__criterion': 'entropy', 'clf__max_depth': 5}"
+9,DT,Bayesian,"{'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 46, 'ccp_alpha': 1.0834696971956091e-05, 'class_weight': None}"
+9,RF,Default,{}
+9,RF,Grid,"{'clf__max_depth': 15, 'clf__n_estimators': 400}"
+9,RF,Bayesian,"{'n_estimators': 700, 'max_depth': None, 'min_samples_leaf': 4, 'max_features': 'sqrt', 'class_weight': None}"
+9,GB,Default,{}
+9,GB,Grid,"{'clf__learning_rate': 0.1, 'clf__n_estimators': 300}"
+9,GB,Bayesian,"{'n_estimators': 400, 'learning_rate': 0.03293110801558068, 'max_depth': 2, 'subsample': 0.6048051518520681, 'min_samples_leaf': 17, 'max_features': 'sqrt'}"
+9,XGB,Default,{}
+9,XGB,Grid,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__n_estimators': 200}"
+9,XGB,Bayesian,"{'n_estimators': 450, 'learning_rate': 0.01797356386187658, 'max_depth': 2, 'min_child_weight': 2.418966643506872, 'subsample': 0.551117512682559, 'colsample_bytree': 0.4898090497990058, 'reg_lambda': 0.5634087907512327, 'reg_alpha': 0.2601170059236846, 'scale_pos_weight': 1.0}"
+9,CatBoost,Default,{}
+9,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+9,CatBoost,Bayesian,"{'iterations': 800, 'learning_rate': 0.012143557062973058, 'depth': 5, 'l2_leaf_reg': 13.533344540072097, 'random_strength': 5.4573851002463725, 'bagging_temperature': 0.29949163646363913, 'auto_class_weights': 'None'}"
+10,LR,Default,{}
+10,LR,Grid,{'clf__C': 1}
+10,LR,Bayesian,"{'C': 0.31040822482529806, 'l1_ratio': 0.46079757651269526, 'class_weight': None}"
+10,SVM,Default,{}
+10,SVM,Grid,"{'clf__C': 0.1, 'clf__gamma': 'scale', 'clf__kernel': 'linear'}"
+10,SVM,Bayesian,"{'kernel': 'linear', 'C': 0.7760834403798511, 'class_weight': None}"
+10,KNN,Default,{}
+10,KNN,Grid,"{'clf__metric': 'manhattan', 'clf__n_neighbors': 13, 'clf__weights': 'distance'}"
+10,KNN,Bayesian,"{'n_neighbors': 72, 'weights': 'distance', 'p': 1}"
+10,DT,Default,{}
+10,DT,Grid,"{'clf__criterion': 'entropy', 'clf__max_depth': 5}"
+10,DT,Bayesian,"{'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 22, 'ccp_alpha': 0.00017660167741804055, 'class_weight': 'balanced'}"
+10,RF,Default,{}
+10,RF,Grid,"{'clf__max_depth': 5, 'clf__n_estimators': 200}"
+10,RF,Bayesian,"{'n_estimators': 500, 'max_depth': 16, 'min_samples_leaf': 3, 'max_features': 'log2', 'class_weight': None}"
+10,GB,Default,{}
+10,GB,Grid,"{'clf__learning_rate': 0.05, 'clf__n_estimators': 300}"
+10,GB,Bayesian,"{'n_estimators': 400, 'learning_rate': 0.031073296028551578, 'max_depth': 2, 'subsample': 0.6999639836981193, 'min_samples_leaf': 8, 'max_features': 'sqrt'}"
+10,XGB,Default,{}
+10,XGB,Grid,"{'clf__learning_rate': 0.1, 'clf__max_depth': 3, 'clf__n_estimators': 200}"
+10,XGB,Bayesian,"{'n_estimators': 600, 'learning_rate': 0.02624301770229368, 'max_depth': 6, 'min_child_weight': 2.3851936890600847, 'subsample': 0.5244092690586993, 'colsample_bytree': 0.3902942251365743, 'reg_lambda': 0.0021575698687550326, 'reg_alpha': 8.197281790236865, 'scale_pos_weight': 5.190789473684211}"
+10,CatBoost,Default,{}
+10,CatBoost,Grid,"{'clf__iterations': 600, 'clf__learning_rate': 0.01}"
+10,CatBoost,Bayesian,"{'iterations': 800, 'learning_rate': 0.014179063999608783, 'depth': 5, 'l2_leaf_reg': 7.190226259186433, 'random_strength': 6.863109049041638, 'bagging_temperature': 0.8263972242141039, 'auto_class_weights': 'None'}"
