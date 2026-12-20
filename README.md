@@ -1,7 +1,14 @@
 # Leakage-safe, theory-aligned employee attrition pipeline
 
 Code for the manuscript *Responsible AI for Digital HR Decision Support* (IBM HR Analytics Employee Attrition dataset, `RawDataset.csv`).
+## Dataset
 
+The analysis uses the publicly available IBM HR Analytics Employee Attrition & Performance dataset.
+
+Data source:
+https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+
+Download the dataset, rename it `RawDataset.csv`, and place it in the root directory of the repository.
 ## Environment
 
 Python 3.14 with the exact package versions pinned in `requirements.txt`:
